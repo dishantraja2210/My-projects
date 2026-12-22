@@ -1,9 +1,11 @@
 # My-projects
 Practice projects
-### Live Projects
+### Me
 - [Portfolio](https://dishantraja2210.github.io/My-projects/)
 ### Marvel pov
 - [Marvel Website](https://marvel-pov.netlify.app)
+###Ipl2027 
+- [Ipl2027 Squad](https://ipl2027teams.netlify.app)
 
 
 
