@@ -6,7 +6,7 @@ Practice projects
 ### Marvel pov
 - [Marvel Website](https://marvel-pov.netlify.app)
 
-### Ipl2027 
+### IPL 2027 
 - [Ipl2027 Squad](https://ipl2027teams.netlify.app)
 
 
