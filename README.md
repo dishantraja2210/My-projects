@@ -12,5 +12,8 @@ Practice projects
 ### Birthdays and aniversaries
 - [B'dates and aniversaries](https://birthdaysandaniversaries.netlify.app)
 
+### Car Info
+- [Car Info](https://carinfo79.netlify.app)
+
 
 
