@@ -10,7 +10,7 @@ Practice projects
 - [Ipl2027 Squad](https://ipl2027teams.netlify.app)
 
 ### Birthdays and aniversaries
-- [B'dates and aniversaries](
+- [B'dates and aniversaries](https://birthdaysandaniversaries.netlify.app)
 
 
 
