@@ -15,5 +15,8 @@ Practice projects
 ### Car Info
 - [Car Info](https://carinfo79.netlify.app)
 
+### Travel India
+- [Travel india](https://travellindia79.netlify.app)
+
 
 
